@@ -119,3 +119,6 @@
 [data-mobile-landscape="true"] .legend{right:62px;width:170px;padding:5px 8px}
 @media(max-width:760px){.basemap-bar{left:8px;max-width:calc(100% - 180px);bottom:calc(var(--overlay-bottom,135px) + 8px)}.legend{right:7px;width:160px;padding:6px 8px}}
 @media(max-width:450px){.basemap-bar{bottom:calc(var(--overlay-bottom,135px) + 52px);max-width:calc(100% - 16px)}}
+
+/* Shared preview correction: contain basemap tile stacking. */
+.map-tiles{z-index:0;isolation:isolate}
