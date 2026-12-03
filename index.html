@@ -12,5 +12,5 @@
 <section class="notes"><p><b>怎么测：</b>选新地点 → 开始 → 观察空白、进度和天气画面；也可在实际页面内搜索其他地点、切温度/云量、拖动和播放。手机用上面的 A / B 按钮切换页面。重新开始会销毁两侧页面和 Provider 缓存，并对天气请求使用 no-store；CDN 边缘缓存热度仍不可控。</p>
 <p><b>技术边界：</b>A 使用原 StaticWeatherProvider 与原 JSON 分块；B 仅替换天气数据 Provider，按当前视野读取同一批、同一精度的 Float32 分块。B 的东亚核心要素来自同一线上发布批次；其他区域、100米风或未提供的要素回退原通道并显示说明。不是完整 Xue / Zarr 实现。</p>
 <p>“同 GitHub CDN”把 A 的原 gzip 原样镜像到与 B 相同站点，控制数据 CDN 差异；“实景”让 A 直连当前生产数据站。最新清单与有效期始终由原数据站验证。底图仍走真实 OSM，底图受阻与天气加载分开观察；两侧同时运行会争用网络，评估耗时请轮换 A→B 和 B→A。</p>
-<p id="data-note"></p><p>此站仅为独立试验，尚未替换生产程序。源代码仓库保持私有；此预览仓库只包含浏览器产物和开放天气样本。天气来源 ECMWF / Open-Meteo · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>；地图 © OpenStreetMap contributors；城市索引 GeoNames。构建与来源信息见 <a href="build-info.json">build-info.json</a>。</p></section>
+<p>计时截至天气色层完成，不代表底图或全部资源完成。天气请求数包含元数据；分块 KiB 不包含元数据、底图和城市索引。</p><p id="data-note"></p><p>此站仅为独立试验，尚未替换生产程序。源代码仓库保持私有；此预览仓库只包含浏览器产物和开放天气样本。天气来源 ECMWF / Open-Meteo · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>；地图 © OpenStreetMap contributors；城市索引 GeoNames。构建与来源信息见 <a href="build-info.json">build-info.json</a>。</p></section>
 <script type="module" src="./onsite-parent.mjs"></script></body></html>

@@ -1,9 +1,9 @@
 {
-  "sourceCommit": "6335021c94eba80e469adabfc54eb99b1ccb00e5",
+  "sourceCommit": "29de1bcb79986365db96c08c5938d2aff36752ae",
   "sourceDirty": false,
   "runId": "ecmwf-ifs025-20261126T1200Z",
   "usableUntil": "2026-12-04T18:00:00Z",
-  "builtAt": "2026-12-03T11:05:48.612Z",
+  "builtAt": "2026-12-03T11:09:57.807Z",
   "trialLayout": {
     "space": 16,
     "time": 1,

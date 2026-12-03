@@ -26,10 +26,10 @@ $('start').onclick=async()=>{
    const status=doc?.querySelector('#status')?.textContent||'加载程序与最新清单…';
    const error=doc?.querySelector('.load-row[data-state="error"]')?.textContent;
    const ready=!!map?.dataset.rasterTime&&Number(map.dataset.weatherCoverage)>0;
-   const p=win?.__weatherPerf||{},fallback=win?.__onsiteFallback||'';
-   $('metric-'+key).textContent=`${ready?'天气已绘制':error?'读取失败':'正在读取'} · ${(elapsed/1000).toFixed(2)} 秒 · 天气 ${Number(p.fetches||0)} 请求 / ${(Number(p.bytesDownloaded||0)/1024).toFixed(1)} KiB · ${fallback||status}`;
+   const p=win?.__weatherPerf||{},fetches=win?.__onsiteWeatherRequests||0,fallback=win?.__onsiteFallback||'';
+   $('metric-'+key).textContent=`${ready?'天气已绘制':error?'读取失败':'正在读取'} · ${(elapsed/1000).toFixed(2)} 秒 · 天气 ${fetches} 请求 / 分块 ${(Number(p.bytesDownloaded||0)/1024).toFixed(1)} KiB · ${fallback||status}`;
    $('metric-'+key).className='metric '+(ready?'pass':error?'error':'waiting');
-   if(ready||error||elapsed>60000){clearInterval(timer);report.arms[key]={elapsedMs:elapsed,ready,error:error||null,fetches:p.fetches||0,bytes:p.bytesDownloaded||0,coverage:map?.dataset.weatherCoverage,time:map?.dataset.rasterTime,layer:map?.dataset.rasterLayer,fallback};resolve();}
+   if(ready||error||elapsed>60000){clearInterval(timer);report.arms[key]={elapsedMs:elapsed,ready,error:error||null,fetches,coreChunkBytes:p.bytesDownloaded||0,coverage:map?.dataset.weatherCoverage,time:map?.dataset.rasterTime,layer:map?.dataset.rasterLayer,fallback};resolve();}
   },100);timers.push(timer);
  });
  if(order==='both')await Promise.all([launch('a'),launch('b')]);else for(const key of order)await launch(key);
