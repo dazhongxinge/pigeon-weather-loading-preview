@@ -1,0 +1,14 @@
+{
+  "sourceCommit": "6335021c94eba80e469adabfc54eb99b1ccb00e5",
+  "sourceDirty": false,
+  "runId": "ecmwf-ifs025-20261126T1200Z",
+  "usableUntil": "2026-12-04T18:00:00Z",
+  "builtAt": "2026-12-03T11:05:48.612Z",
+  "trialLayout": {
+    "space": 16,
+    "time": 1,
+    "float": "Float32",
+    "precision": "same upstream Float32"
+  },
+  "sourceManifestSha256": "475e16c302a797add686d1fed39e36427839e7b780c9a93df3cf9aa3db7066e3"
+}
