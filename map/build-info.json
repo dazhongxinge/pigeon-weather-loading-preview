@@ -1,0 +1,17 @@
+{
+  "sourceCommit": "35f1890398977620a700569ab65f808b9186b72d",
+  "sourceDirty": false,
+  "builtAt": "2026-12-04T05:08:58.005Z",
+  "artifactId": "63a9912a075bd6c832326896ecafded9f2b8ff8e120ee62c369cab902d3ecd0a",
+  "runId": "ecmwf-ifs025-20261126T1200Z",
+  "usableUntil": "2026-12-04T18:00:00Z",
+  "candidates": [
+    "original",
+    "optimized",
+    "maplibre",
+    "openlayers"
+  ],
+  "scope": "Basemap renderer comparison in actual app; same original weather provider, camera gestures, CPU weather overlays and route logic. Not a full native SDK migration.",
+  "weatherCache": "Ordinary HTTP cache retained; actual observation recorded where timing access is available",
+  "files": 81
+}

@@ -1,0 +1,375 @@
+{
+  "checkedAt": "2026-12-04T05:08:57.271Z",
+  "packages": [
+    {
+      "name": "@mapbox/jsonlint-lines-primitives",
+      "version": "2.0.3",
+      "license": "MIT",
+      "noticeFiles": [
+        "LICENSE"
+      ]
+    },
+    {
+      "name": "@mapbox/point-geometry",
+      "version": "1.1.0",
+      "license": "ISC",
+      "noticeFiles": [
+        "LICENSE"
+      ]
+    },
+    {
+      "name": "@mapbox/tiny-sdf",
+      "version": "2.3.0",
+      "license": "BSD-2-Clause",
+      "noticeFiles": [
+        "LICENSE.txt"
+      ]
+    },
+    {
+      "name": "@mapbox/unitbezier",
+      "version": "1.0.0",
+      "license": "BSD-2-Clause",
+      "noticeFiles": [
+        "LICENSE"
+      ]
+    },
+    {
+      "name": "@mapbox/vector-tile",
+      "version": "3.0.0",
+      "license": "BSD-3-Clause",
+      "noticeFiles": [
+        "LICENSE.txt"
+      ]
+    },
+    {
+      "name": "@maplibre/geojson-vt",
+      "version": "7.0.1",
+      "license": "ISC",
+      "noticeFiles": [
+        "LICENSE"
+      ]
+    },
+    {
+      "name": "@maplibre/maplibre-gl-style-spec",
+      "version": "26.11.0",
+      "license": "ISC",
+      "noticeFiles": [
+        "LICENSE.txt"
+      ]
+    },
+    {
+      "name": "@maplibre/mlt",
+      "version": "1.4.0",
+      "license": "(MIT OR Apache-2.0)",
+      "noticeFiles": [
+        "LICENSE.txt"
+      ]
+    },
+    {
+      "name": "@maplibre/vt-pbf",
+      "version": "4.3.3",
+      "license": "MIT",
+      "noticeFiles": [
+        "LICENSE"
+      ]
+    },
+    {
+      "name": "@petamoriken/float16",
+      "version": "3.9.3",
+      "license": "MIT",
+      "noticeFiles": [
+        "LICENSE"
+      ]
+    },
+    {
+      "name": "@types/geojson",
+      "version": "7946.0.16",
+      "license": "MIT",
+      "noticeFiles": [
+        "LICENSE"
+      ]
+    },
+    {
+      "name": "@types/rbush",
+      "version": "4.0.0",
+      "license": "MIT",
+      "noticeFiles": [
+        "LICENSE"
+      ]
+    },
+    {
+      "name": "@zarrita/storage",
+      "version": "0.2.1",
+      "license": "MIT",
+      "noticeFiles": [
+        "LICENSE"
+      ]
+    },
+    {
+      "name": "bidi-js",
+      "version": "1.1.0",
+      "license": "MIT",
+      "noticeFiles": [
+        "LICENSE.txt"
+      ]
+    },
+    {
+      "name": "earcut",
+      "version": "3.2.4",
+      "license": "ISC",
+      "noticeFiles": [
+        "LICENSE"
+      ]
+    },
+    {
+      "name": "fflate",
+      "version": "0.8.3",
+      "license": "MIT",
+      "noticeFiles": [
+        "LICENSE"
+      ]
+    },
+    {
+      "name": "geotiff",
+      "version": "3.1.0-beta.0",
+      "license": "MIT",
+      "noticeFiles": [
+        "LICENSE"
+      ]
+    },
+    {
+      "name": "gl-matrix",
+      "version": "3.4.4",
+      "license": "MIT",
+      "noticeFiles": [
+        "LICENSE.md"
+      ]
+    },
+    {
+      "name": "json-stringify-pretty-compact",
+      "version": "4.0.0",
+      "license": "MIT",
+      "noticeFiles": [
+        "LICENSE"
+      ]
+    },
+    {
+      "name": "kdbush",
+      "version": "4.1.0",
+      "license": "ISC",
+      "noticeFiles": [
+        "LICENSE"
+      ]
+    },
+    {
+      "name": "lerc",
+      "version": "3.0.0",
+      "license": "Apache-2.0",
+      "noticeFiles": [
+        "LercDecode.js#copyright",
+        "Apache-2.0 full text from web-worker distribution"
+      ]
+    },
+    {
+      "name": "maplibre-gl",
+      "version": "6.20.0",
+      "license": "BSD-3-Clause",
+      "noticeFiles": [
+        "LICENSE.txt"
+      ]
+    },
+    {
+      "name": "minimist",
+      "version": "1.2.8",
+      "license": "MIT",
+      "noticeFiles": [
+        "LICENSE"
+      ]
+    },
+    {
+      "name": "murmurhash-js",
+      "version": "1.0.0",
+      "license": "MIT",
+      "noticeFiles": [
+        "README.md#License"
+      ]
+    },
+    {
+      "name": "numcodecs",
+      "version": "0.3.2",
+      "license": "MIT",
+      "noticeFiles": [
+        "LICENSE"
+      ]
+    },
+    {
+      "name": "ol",
+      "version": "10.11.0",
+      "license": "BSD-2-Clause",
+      "noticeFiles": [
+        "LICENSE.md"
+      ]
+    },
+    {
+      "name": "ol/node_modules/pbf",
+      "version": "5.1.2",
+      "license": "BSD-3-Clause",
+      "noticeFiles": [
+        "LICENSE"
+      ]
+    },
+    {
+      "name": "pako",
+      "version": "2.2.0",
+      "license": "(MIT AND Zlib)",
+      "noticeFiles": [
+        "LICENSE"
+      ]
+    },
+    {
+      "name": "parse-headers",
+      "version": "2.0.6",
+      "license": "MIT",
+      "noticeFiles": [
+        "LICENCE"
+      ]
+    },
+    {
+      "name": "pbf",
+      "version": "5.2.1",
+      "license": "BSD-3-Clause",
+      "noticeFiles": [
+        "LICENSE"
+      ]
+    },
+    {
+      "name": "potpack",
+      "version": "2.1.0",
+      "license": "ISC",
+      "noticeFiles": [
+        "LICENSE"
+      ]
+    },
+    {
+      "name": "protocol-buffers-schema",
+      "version": "3.6.1",
+      "license": "MIT",
+      "noticeFiles": [
+        "LICENSE"
+      ]
+    },
+    {
+      "name": "quick-lru",
+      "version": "6.1.2",
+      "license": "MIT",
+      "noticeFiles": [
+        "license"
+      ]
+    },
+    {
+      "name": "quickselect",
+      "version": "3.0.0",
+      "license": "ISC",
+      "noticeFiles": [
+        "LICENSE"
+      ]
+    },
+    {
+      "name": "rbush",
+      "version": "4.0.1",
+      "license": "MIT",
+      "noticeFiles": [
+        "LICENSE"
+      ]
+    },
+    {
+      "name": "reference-spec-reader",
+      "version": "0.2.0",
+      "license": "MIT",
+      "noticeFiles": [
+        "LICENSE"
+      ]
+    },
+    {
+      "name": "require-from-string",
+      "version": "2.0.2",
+      "license": "MIT",
+      "noticeFiles": [
+        "license"
+      ]
+    },
+    {
+      "name": "resolve-protobuf-schema",
+      "version": "2.1.0",
+      "license": "MIT",
+      "noticeFiles": [
+        "LICENSE"
+      ]
+    },
+    {
+      "name": "tinyqueue",
+      "version": "3.0.0",
+      "license": "ISC",
+      "noticeFiles": [
+        "LICENSE"
+      ]
+    },
+    {
+      "name": "unzipit",
+      "version": "2.1.1",
+      "license": "MIT",
+      "noticeFiles": [
+        "LICENSE.md"
+      ]
+    },
+    {
+      "name": "web-worker",
+      "version": "1.5.0",
+      "license": "Apache-2.0",
+      "noticeFiles": [
+        "LICENSE"
+      ]
+    },
+    {
+      "name": "xml-utils",
+      "version": "1.10.2",
+      "license": "CC0-1.0",
+      "noticeFiles": [
+        "LICENSE"
+      ]
+    },
+    {
+      "name": "zarrita",
+      "version": "0.7.7",
+      "license": "MIT",
+      "noticeFiles": [
+        "LICENSE"
+      ]
+    },
+    {
+      "name": "zstddec",
+      "version": "0.2.0",
+      "license": "MIT AND BSD-3-Clause",
+      "noticeFiles": [
+        "LICENSE"
+      ]
+    },
+    {
+      "name": "zustand",
+      "version": "5.1.0",
+      "license": "MIT",
+      "noticeFiles": [
+        "LICENSE"
+      ]
+    }
+  ],
+  "tileService": {
+    "name": "OpenStreetMap public raster tiles",
+    "policy": "https://operations.osmfoundation.org/policies/tiles/",
+    "commercialInteractiveUse": true,
+    "bulkDownload": false,
+    "defaultNoCache": false,
+    "attribution": true
+  },
+  "paidMapServices": []
+}
