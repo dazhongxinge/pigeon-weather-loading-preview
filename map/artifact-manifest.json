@@ -1,5 +1,5 @@
 {
-  "artifactId": "0f3d53d05a62aa2c3458f451d15b9b9228d4bd7437b533277eee6ccbef2baf43",
+  "artifactId": "1cd55074b7e0b1480a261feece5004830703711b05f3017bdc2ff8226d232b1d",
   "files": [
     {
       "path": ".nojekyll",
@@ -444,7 +444,7 @@
     {
       "path": "health.txt",
       "bytes": 27,
-      "sha256": "e8e48e0bbc45ac1ba9833072908ab16a6ce20f0b6998fd702a0baa2802228bd6"
+      "sha256": "44f822b13824bafb8c0f70bb7e16b257b3339ffcc5c5a47b96e3ec90269699c9"
     },
     {
       "path": "index.html",
@@ -454,7 +454,7 @@
     {
       "path": "license-audit.json",
       "bytes": 7275,
-      "sha256": "2f616b176c526c65cfccfef13bdd79ff13e14c407ced4099c6d6b23419658b9c"
+      "sha256": "6184f1b4faaad3037d761231788e97d3786c325e4083f9bcdb25c25fcb9cac14"
     },
     {
       "path": "original-data/t000/core.json.gz",
@@ -3527,9 +3527,9 @@
       "sha256": "d3100d4a3b14dc39f44008c0414d4269a3edb4debcd1ac8f5379958bb269d5ec"
     },
     {
-      "path": "vector-lab-5CT7HKWP.mjs",
-      "bytes": 1113884,
-      "sha256": "857beeed3317b235435e46bcd01a54cf79018f893377f1b823771635b0be3f48"
+      "path": "vector-lab-DY3B5BCQ.mjs",
+      "bytes": 1114722,
+      "sha256": "bc154fa1ddfadc1aa7b6f04994a3ab207dd82710f026cb35c728ed09bc35efd9"
     },
     {
       "path": "vector-lab.css",
@@ -3544,7 +3544,7 @@
     {
       "path": "vector.html",
       "bytes": 2000,
-      "sha256": "8ca77e546d72bfd891eea3b85fb469a74533e1049b3603de204c6d71e7b52fbf"
+      "sha256": "7919d3bcea452a3e5156e8e234e65b61ea6408fc5e2aa4223a495419a3bfdd9c"
     },
     {
       "path": "visual-parent-3Z65QVTO.mjs",

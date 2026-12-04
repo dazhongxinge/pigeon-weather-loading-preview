@@ -1,8 +1,8 @@
 {
-  "sourceCommit": "545f8fe2082c21a34994e21ecb66d4f422cb9806",
+  "sourceCommit": "e47b7ca555f43ce534cf196daef2b8e60f0cd607",
   "sourceDirty": false,
-  "builtAt": "2026-12-04T10:59:57.601Z",
-  "artifactId": "0f3d53d05a62aa2c3458f451d15b9b9228d4bd7437b533277eee6ccbef2baf43",
+  "builtAt": "2026-12-04T11:10:18.082Z",
+  "artifactId": "1cd55074b7e0b1480a261feece5004830703711b05f3017bdc2ff8226d232b1d",
   "runId": "ecmwf-ifs025-20261126T1200Z",
   "usableUntil": "2026-12-04T18:00:00Z",
   "candidates": [
@@ -11,11 +11,17 @@
     "maplibre",
     "openlayers"
   ],
-  "scope": "Serial actual-app benchmark plus parallel visual replay; same numerical provider, camera gestures, CPU weather overlays and route logic. Not a full native SDK migration.",
+  "scope": "Original-weather serial/parallel comparisons plus isolated basemap admission and native-vector delivery labs. Vector lab excludes weather; no production SDK migration.",
   "archiveReplay": {
     "mode": "archived-forecast-replay",
     "times": 57,
     "manifestSha256": "475e16c302a797add686d1fed39e36427839e7b780c9a93df3cf9aa3db7066e3"
+  },
+  "vectorDelivery": {
+    "datasetId": "abb66e6f533fcb3d",
+    "sourceBuild": "20261203.pmtiles",
+    "clientByteCacheLimit": 8388608,
+    "staticPagesRangeSupported": false
   },
   "weatherCache": "Ordinary HTTP cache retained; parallel viewer shares archive downloads; no independent ranking from parallel mode",
   "files": 712
