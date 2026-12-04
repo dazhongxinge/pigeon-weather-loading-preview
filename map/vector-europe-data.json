@@ -1,0 +1,205 @@
+{
+  "schema": 1,
+  "id": "9e10afa0cea83a8a",
+  "area": "europe",
+  "source": "https://build.protomaps.com/20261203.pmtiles",
+  "sourceBuild": {
+    "key": "20261203.pmtiles",
+    "size": 140116579669,
+    "md5sum": "332NoJuSY0bV8ZEVTUCRbA==",
+    "b3sum": "7a5877b665aea4b4bf2bb5fefd5e0e38dc85130529eb20d348611249b08a60e5",
+    "uploaded": "2026-12-03T08:58:10.401Z",
+    "version": "4.15.2"
+  },
+  "attribution": "© OpenStreetMap contributors · Protomaps · Natural Earth",
+  "license": "ODbL produced work; © OpenStreetMap contributors; Protomaps; Natural Earth",
+  "terms": "https://docs.protomaps.com/basemaps/downloads",
+  "processing": "Official partial PMTiles extraction. Original MVT bytes retained, gzip re-encoded. Continuous regional levels 5–11 plus eight city street samples 12–14. No public tile-server scraping.",
+  "sets": [
+    {
+      "id": "overview",
+      "name": "全球低倍率概览",
+      "bounds": [
+        -180,
+        -85,
+        180,
+        85
+      ],
+      "minZoom": 0,
+      "maxZoom": 4,
+      "tileCount": 341,
+      "archiveBytes": 5971099,
+      "archiveSha256": "d279266519a098580b4e1b50960bd7145bba43cf575c423580190ca8547b548c",
+      "archive": "./vector-data/abb66e6f533fcb3d/overview.pmtiles",
+      "xyz": "./vector-data/abb66e6f533fcb3d/xyz/overview/{z}/{x}/{y}.mvt.gz"
+    },
+    {
+      "id": "europe-region",
+      "name": "欧洲连续区域",
+      "bounds": [
+        -3.3,
+        50.4,
+        6,
+        53.7
+      ],
+      "minZoom": 5,
+      "maxZoom": 11,
+      "tileCount": 2351,
+      "tileBytes": 129815936,
+      "xyz": "./vector-data/9e10afa0cea83a8a/xyz/europe-region/{z}/{x}/{y}.mvt.gz"
+    },
+    {
+      "id": "brussels",
+      "name": "比利时 · 布鲁塞尔",
+      "point": [
+        4.3517,
+        50.8503
+      ],
+      "bounds": [
+        4.2767,
+        50.7953,
+        4.4267,
+        50.9053
+      ],
+      "minZoom": 12,
+      "maxZoom": 14,
+      "tileCount": 101,
+      "tileBytes": 5887982,
+      "xyz": "./vector-data/9e10afa0cea83a8a/xyz/brussels/{z}/{x}/{y}.mvt.gz"
+    },
+    {
+      "id": "antwerp",
+      "name": "比利时 · 安特卫普",
+      "point": [
+        4.4025,
+        51.2194
+      ],
+      "bounds": [
+        4.3275,
+        51.1644,
+        4.4775,
+        51.2744
+      ],
+      "minZoom": 12,
+      "maxZoom": 14,
+      "tileCount": 98,
+      "tileBytes": 3260332,
+      "xyz": "./vector-data/9e10afa0cea83a8a/xyz/antwerp/{z}/{x}/{y}.mvt.gz"
+    },
+    {
+      "id": "rotterdam",
+      "name": "荷兰 · 鹿特丹",
+      "point": [
+        4.4792,
+        51.9225
+      ],
+      "bounds": [
+        4.4041999999999994,
+        51.8675,
+        4.5542,
+        51.9775
+      ],
+      "minZoom": 12,
+      "maxZoom": 14,
+      "tileCount": 98,
+      "tileBytes": 4750395,
+      "xyz": "./vector-data/9e10afa0cea83a8a/xyz/rotterdam/{z}/{x}/{y}.mvt.gz"
+    },
+    {
+      "id": "amsterdam",
+      "name": "荷兰 · 阿姆斯特丹",
+      "point": [
+        4.9041,
+        52.3676
+      ],
+      "bounds": [
+        4.8290999999999995,
+        52.3126,
+        4.9791,
+        52.4226
+      ],
+      "minZoom": 12,
+      "maxZoom": 14,
+      "tileCount": 106,
+      "tileBytes": 6416720,
+      "xyz": "./vector-data/9e10afa0cea83a8a/xyz/amsterdam/{z}/{x}/{y}.mvt.gz"
+    },
+    {
+      "id": "dover",
+      "name": "英国 · 多佛",
+      "point": [
+        1.3134,
+        51.1279
+      ],
+      "bounds": [
+        1.2384,
+        51.0729,
+        1.3883999999999999,
+        51.1829
+      ],
+      "minZoom": 12,
+      "maxZoom": 14,
+      "tileCount": 98,
+      "tileBytes": 796219,
+      "xyz": "./vector-data/9e10afa0cea83a8a/xyz/dover/{z}/{x}/{y}.mvt.gz"
+    },
+    {
+      "id": "london",
+      "name": "英国 · 伦敦",
+      "point": [
+        -0.1276,
+        51.5072
+      ],
+      "bounds": [
+        -0.2026,
+        51.4522,
+        -0.052599999999999994,
+        51.5622
+      ],
+      "minZoom": 12,
+      "maxZoom": 14,
+      "tileCount": 101,
+      "tileBytes": 7572324,
+      "xyz": "./vector-data/9e10afa0cea83a8a/xyz/london/{z}/{x}/{y}.mvt.gz"
+    },
+    {
+      "id": "birmingham",
+      "name": "英国 · 伯明翰",
+      "point": [
+        -1.9027,
+        52.4862
+      ],
+      "bounds": [
+        -1.9777,
+        52.4312,
+        -1.8277,
+        52.541199999999996
+      ],
+      "minZoom": 12,
+      "maxZoom": 14,
+      "tileCount": 106,
+      "tileBytes": 4919986,
+      "xyz": "./vector-data/9e10afa0cea83a8a/xyz/birmingham/{z}/{x}/{y}.mvt.gz"
+    },
+    {
+      "id": "manchester",
+      "name": "英国 · 曼彻斯特",
+      "point": [
+        -2.2426,
+        53.4808
+      ],
+      "bounds": [
+        -2.3176,
+        53.4258,
+        -2.1675999999999997,
+        53.5358
+      ],
+      "minZoom": 12,
+      "maxZoom": 14,
+      "tileCount": 101,
+      "tileBytes": 4317567,
+      "xyz": "./vector-data/9e10afa0cea83a8a/xyz/manchester/{z}/{x}/{y}.mvt.gz"
+    }
+  ],
+  "scope": "Continuous inter-city coverage at native zoom 5–11 in [-3.3,50.4,6,53.7]; eight marked city samples at native zoom 12–14. Not nationwide street coverage. Automatic viewport loading; no search required."
+}

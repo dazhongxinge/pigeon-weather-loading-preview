@@ -1,8 +1,8 @@
 {
-  "sourceCommit": "42455ea8f7f6140816da1af46895043ae3e26872",
+  "sourceCommit": "4aba0ee07ddbac1b691b7251a9433aeaa356b03f",
   "sourceDirty": false,
-  "builtAt": "2026-12-04T11:19:50.597Z",
-  "artifactId": "f316b743c1c5ea1910900cb026f82ae07b3a26cc4215f25525e645ddf94afb9c",
+  "builtAt": "2026-12-04T13:01:55.878Z",
+  "artifactId": "f55c152947fa1ca425e0daf7eab51bba631522e97d8ff3877004ea1c589a1ca7",
   "runId": "ecmwf-ifs025-20261126T1200Z",
   "usableUntil": "2026-12-04T18:00:00Z",
   "candidates": [
@@ -17,6 +17,12 @@
     "times": 57,
     "manifestSha256": "475e16c302a797add686d1fed39e36427839e7b780c9a93df3cf9aa3db7066e3"
   },
+  "europeDelivery": {
+    "datasetId": "9e10afa0cea83a8a",
+    "citySamples": 8,
+    "continuousNativeMaxZoom": 11,
+    "cityNativeMaxZoom": 14
+  },
   "vectorDelivery": {
     "datasetId": "abb66e6f533fcb3d",
     "sourceBuild": "20261203.pmtiles",
@@ -24,5 +30,5 @@
     "staticPagesRangeSupported": false
   },
   "weatherCache": "Ordinary HTTP cache retained; parallel viewer shares archive downloads; no independent ranking from parallel mode",
-  "files": 712
+  "files": 3874
 }
