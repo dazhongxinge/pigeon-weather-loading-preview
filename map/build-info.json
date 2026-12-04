@@ -1,8 +1,8 @@
 {
-  "sourceCommit": "e47b7ca555f43ce534cf196daef2b8e60f0cd607",
+  "sourceCommit": "42455ea8f7f6140816da1af46895043ae3e26872",
   "sourceDirty": false,
-  "builtAt": "2026-12-04T11:10:18.082Z",
-  "artifactId": "1cd55074b7e0b1480a261feece5004830703711b05f3017bdc2ff8226d232b1d",
+  "builtAt": "2026-12-04T11:19:50.597Z",
+  "artifactId": "f316b743c1c5ea1910900cb026f82ae07b3a26cc4215f25525e645ddf94afb9c",
   "runId": "ecmwf-ifs025-20261126T1200Z",
   "usableUntil": "2026-12-04T18:00:00Z",
   "candidates": [
