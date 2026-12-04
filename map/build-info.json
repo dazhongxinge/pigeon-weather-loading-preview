@@ -1,8 +1,8 @@
 {
-  "sourceCommit": "35f1890398977620a700569ab65f808b9186b72d",
+  "sourceCommit": "18b53dccb28b1e920bcd4c21ef8b45f9441da557",
   "sourceDirty": false,
-  "builtAt": "2026-12-04T05:08:58.005Z",
-  "artifactId": "63a9912a075bd6c832326896ecafded9f2b8ff8e120ee62c369cab902d3ecd0a",
+  "builtAt": "2026-12-04T05:15:02.583Z",
+  "artifactId": "33a350c8c7ed6b06952ee661500ca2e4fadbb6b66a8a03982c5aa68a14089d40",
   "runId": "ecmwf-ifs025-20261126T1200Z",
   "usableUntil": "2026-12-04T18:00:00Z",
   "candidates": [
@@ -13,5 +13,5 @@
   ],
   "scope": "Basemap renderer comparison in actual app; same original weather provider, camera gestures, CPU weather overlays and route logic. Not a full native SDK migration.",
   "weatherCache": "Ordinary HTTP cache retained; actual observation recorded where timing access is available",
-  "files": 81
+  "files": 82
 }
