@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-04T08:06:47.980Z",
+  "checkedAt": "2026-12-04T10:59:56.531Z",
   "packages": [
     {
       "name": "@mapbox/jsonlint-lines-primitives",
@@ -240,6 +240,14 @@
       "license": "BSD-3-Clause",
       "noticeFiles": [
         "LICENSE"
+      ]
+    },
+    {
+      "name": "pmtiles",
+      "version": "4.5.0",
+      "license": "BSD-3-Clause",
+      "noticeFiles": [
+        "notices/pmtiles-4.5.0-LICENSE.txt (upstream commit 3b10e67edb65c6b04549f74c0279cef8328d859c)"
       ]
     },
     {

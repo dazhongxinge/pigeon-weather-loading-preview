@@ -1,0 +1,100 @@
+{
+  "schema": 1,
+  "id": "abb66e6f533fcb3d",
+  "source": "https://build.protomaps.com/20261203.pmtiles",
+  "sourceBuild": {
+    "key": "20261203.pmtiles",
+    "size": 140116579669,
+    "md5sum": "332NoJuSY0bV8ZEVTUCRbA==",
+    "b3sum": "7a5877b665aea4b4bf2bb5fefd5e0e38dc85130529eb20d348611249b08a60e5",
+    "uploaded": "2026-12-03T08:58:10.401Z",
+    "version": "4.15.2"
+  },
+  "attribution": "© OpenStreetMap contributors · Protomaps · Natural Earth",
+  "license": "ODbL produced work; © OpenStreetMap contributors; Protomaps; Natural Earth",
+  "terms": "https://docs.protomaps.com/basemaps/downloads",
+  "processing": "Officially allowed regional extraction through PMTiles Range reads. Original MVT bytes gzip re-encoded. Same bytes used for XYZ and PMTiles; custom lightweight style is not OSM Carto equivalence.",
+  "sets": [
+    {
+      "id": "overview",
+      "name": "全球低倍率概览",
+      "bounds": [
+        -180,
+        -85,
+        180,
+        85
+      ],
+      "minZoom": 0,
+      "maxZoom": 4,
+      "tileCount": 341,
+      "archiveBytes": 5971099,
+      "archiveSha256": "d279266519a098580b4e1b50960bd7145bba43cf575c423580190ca8547b548c",
+      "archive": "./vector-data/abb66e6f533fcb3d/overview.pmtiles",
+      "xyz": "./vector-data/abb66e6f533fcb3d/xyz/overview/{z}/{x}/{y}.mvt.gz"
+    },
+    {
+      "id": "beijing",
+      "name": "北京样本",
+      "point": [
+        116.397,
+        39.907
+      ],
+      "bounds": [
+        116.34,
+        39.87,
+        116.45,
+        39.96
+      ],
+      "minZoom": 5,
+      "maxZoom": 14,
+      "tileCount": 67,
+      "archiveBytes": 3301464,
+      "archiveSha256": "b860c03f7399f50c7dee64f1358b207128afc7b20ab735da5355f0015a8662de",
+      "archive": "./vector-data/abb66e6f533fcb3d/beijing.pmtiles",
+      "xyz": "./vector-data/abb66e6f533fcb3d/xyz/beijing/{z}/{x}/{y}.mvt.gz"
+    },
+    {
+      "id": "shanghai",
+      "name": "上海样本",
+      "point": [
+        121.485,
+        31.23
+      ],
+      "bounds": [
+        121.43,
+        31.18,
+        121.54,
+        31.28
+      ],
+      "minZoom": 5,
+      "maxZoom": 14,
+      "tileCount": 70,
+      "archiveBytes": 3701795,
+      "archiveSha256": "560cc3fcf5dbf15deb22f47388b53dc98e129811dabccfcb7503ed57936c3238",
+      "archive": "./vector-data/abb66e6f533fcb3d/shanghai.pmtiles",
+      "xyz": "./vector-data/abb66e6f533fcb3d/xyz/shanghai/{z}/{x}/{y}.mvt.gz"
+    },
+    {
+      "id": "qingdao",
+      "name": "青岛样本",
+      "point": [
+        120.375,
+        36.07
+      ],
+      "bounds": [
+        120.31,
+        36.02,
+        120.43,
+        36.12
+      ],
+      "minZoom": 5,
+      "maxZoom": 14,
+      "tileCount": 73,
+      "archiveBytes": 1688377,
+      "archiveSha256": "fcc7e25146d0b222de1808badb2a4216a69ef1c699a5a6b122aeaa9dc2762798",
+      "archive": "./vector-data/abb66e6f533fcb3d/qingdao.pmtiles",
+      "xyz": "./vector-data/abb66e6f533fcb3d/xyz/qingdao/{z}/{x}/{y}.mvt.gz"
+    }
+  ],
+  "scope": "Globally available low-zoom overview; detailed streets limited to the three marked sample rectangles. Native detail through zoom 14; zoom 15-18 is vector overzoom, not additional data."
+}

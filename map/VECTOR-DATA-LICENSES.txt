@@ -1,0 +1,13 @@
+Regional vector-map experiment
+
+© OpenStreetMap contributors · Protomaps · Natural Earth
+ODbL produced work; © OpenStreetMap contributors; Protomaps; Natural Earth
+Data source: https://build.protomaps.com/20261203.pmtiles
+Official redistribution/partial downloads: https://docs.protomaps.com/basemaps/downloads
+OpenStreetMap attribution and ODbL: https://www.openstreetmap.org/copyright
+ODbL text: https://opendatacommons.org/licenses/odbl/1-0/
+Protomaps source: https://github.com/protomaps/basemaps
+Natural Earth public domain: https://www.naturalearthdata.com/about/terms-of-use/
+Processing: Officially allowed regional extraction through PMTiles Range reads. Original MVT bytes gzip re-encoded. Same bytes used for XYZ and PMTiles; custom lightweight style is not OSM Carto equivalence.
+
+Archives and individual tiles in this artifact expose the same extracted map data. No public OSM tile-server scraping was used. No third-party font files or sprite files are distributed.

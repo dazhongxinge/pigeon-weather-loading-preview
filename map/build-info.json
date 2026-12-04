@@ -1,8 +1,8 @@
 {
-  "sourceCommit": "0a865a099e7f3f59b5c683a6ed952bdea907a1bb",
+  "sourceCommit": "545f8fe2082c21a34994e21ecb66d4f422cb9806",
   "sourceDirty": false,
-  "builtAt": "2026-12-04T08:06:48.927Z",
-  "artifactId": "2634170aa64c02e8be22767240679f6d1ddcd1af7b265c5b0ac62869cbf41a87",
+  "builtAt": "2026-12-04T10:59:57.601Z",
+  "artifactId": "0f3d53d05a62aa2c3458f451d15b9b9228d4bd7437b533277eee6ccbef2baf43",
   "runId": "ecmwf-ifs025-20261126T1200Z",
   "usableUntil": "2026-12-04T18:00:00Z",
   "candidates": [
@@ -18,5 +18,5 @@
     "manifestSha256": "475e16c302a797add686d1fed39e36427839e7b780c9a93df3cf9aa3db7066e3"
   },
   "weatherCache": "Ordinary HTTP cache retained; parallel viewer shares archive downloads; no independent ranking from parallel mode",
-  "files": 151
+  "files": 712
 }
