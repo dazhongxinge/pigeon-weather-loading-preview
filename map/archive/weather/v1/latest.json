@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "currentRunId": "ecmwf-ifs025-20261126T1200Z",
+  "fallbackRunId": null,
+  "publishedAt": "2026-11-27T03:33:16Z",
+  "availableUntil": "2026-12-04T18:00:00Z",
+  "retireAt": "2026-11-29T00:00:00Z",
+  "manifestPath": "/weather/v1/runs/ecmwf-ifs025-20261126T1200Z/manifest.json",
+  "fallbackManifestPath": null
+}

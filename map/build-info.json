@@ -1,8 +1,8 @@
 {
-  "sourceCommit": "18b53dccb28b1e920bcd4c21ef8b45f9441da557",
+  "sourceCommit": "eb907a66068f5774818c3c4945abbb27e45ff4e3",
   "sourceDirty": false,
-  "builtAt": "2026-12-04T05:15:02.583Z",
-  "artifactId": "33a350c8c7ed6b06952ee661500ca2e4fadbb6b66a8a03982c5aa68a14089d40",
+  "builtAt": "2026-12-04T07:03:14.734Z",
+  "artifactId": "b8f5e9904cd99bdc92596c645e8fa21172f8e3f822a50e3bb8c884bf249c3591",
   "runId": "ecmwf-ifs025-20261126T1200Z",
   "usableUntil": "2026-12-04T18:00:00Z",
   "candidates": [
@@ -11,7 +11,12 @@
     "maplibre",
     "openlayers"
   ],
-  "scope": "Basemap renderer comparison in actual app; same original weather provider, camera gestures, CPU weather overlays and route logic. Not a full native SDK migration.",
-  "weatherCache": "Ordinary HTTP cache retained; actual observation recorded where timing access is available",
-  "files": 82
+  "scope": "Serial actual-app benchmark plus parallel visual replay; same numerical provider, camera gestures, CPU weather overlays and route logic. Not a full native SDK migration.",
+  "archiveReplay": {
+    "mode": "archived-forecast-replay",
+    "times": 57,
+    "manifestSha256": "475e16c302a797add686d1fed39e36427839e7b780c9a93df3cf9aa3db7066e3"
+  },
+  "weatherCache": "Ordinary HTTP cache retained; parallel viewer shares archive downloads; no independent ranking from parallel mode",
+  "files": 149
 }
