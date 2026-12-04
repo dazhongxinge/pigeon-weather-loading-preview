@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>并列联动 · 地图与天气对照</title><link rel="stylesheet" href="./visual.css"></head>
-<body><header><div class="heading"><h1>并列联动 · 地图与天气对照</h1><a href="./index.html">单组串行测速</a></div>
+<body><header><div class="heading"><h1>并列联动 · 地图与天气对照</h1><a href="./basemap.html">纯底图请求诊断</a><a href="./index.html">单组串行测速</a></div>
 <p class="archive-note">历史起报预报回放 · 不是当前天气或实测。完整原生时序用于核对天气变化。</p><p id="visual-version">读取版本和归档目录…</p>
 <div class="tools"><label>地点 <select id="visual-place"></select></label><label>天气 <select id="visual-layer"><option value="wind">10 m 风</option><option value="temperature">2 m 温度</option><option value="cloud">总云量</option><option value="precipitation">降水</option><option value="pressure">海平面气压</option><option value="humidity">相对湿度</option></select></label><label><input id="visual-weather" type="checkbox" checked>叠加天气</label><label>色层强度 <input id="visual-opacity" type="range" min="0" max="1" step="0.05" value="0.65"></label></div>
 <div id="visual-candidates" class="tools candidates"></div><div class="tools"><button id="visual-start" class="primary">打开并列对照</button><button id="visual-close" disabled>关闭视图</button><button id="visual-export">导出本轮记录</button></div>

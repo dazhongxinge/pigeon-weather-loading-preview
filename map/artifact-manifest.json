@@ -1,5 +1,5 @@
 {
-  "artifactId": "b8f5e9904cd99bdc92596c645e8fa21172f8e3f822a50e3bb8c884bf249c3591",
+  "artifactId": "2634170aa64c02e8be22767240679f6d1ddcd1af7b265c5b0ac62869cbf41a87",
   "files": [
     {
       "path": ".nojekyll",
@@ -422,6 +422,16 @@
       "sha256": "475e16c302a797add686d1fed39e36427839e7b780c9a93df3cf9aa3db7066e3"
     },
     {
+      "path": "basemap-lab-KWU526P5.mjs",
+      "bytes": 80260,
+      "sha256": "9241d5d362a53e5af27b5ee6432ae71fb2ca52c44a5c0599a165800715ce6f9e"
+    },
+    {
+      "path": "basemap.html",
+      "bytes": 2343,
+      "sha256": "565db53abaf9b56d6e571cea9bb57b2071eb57fa83530b5cdfb5ab1d6f6fb02f"
+    },
+    {
       "path": "data/cities.json",
       "bytes": 4586405,
       "sha256": "44027e4ac1ce5739a919ac9a34b8567085c7772f62078b313428053a7ac81f86"
@@ -429,7 +439,7 @@
     {
       "path": "health.txt",
       "bytes": 27,
-      "sha256": "5d33ddd69d9efefe9fb366714b9452d20395b802d8cd399728d6858f7f83ec5e"
+      "sha256": "62a16876857dd9a528c005941f419456e4057d3ae46c010d1e84a25a2d07de2b"
     },
     {
       "path": "index.html",
@@ -439,7 +449,7 @@
     {
       "path": "license-audit.json",
       "bytes": 7044,
-      "sha256": "465ff59e4ba589f384f3dd553ea6de9323fd5061a346a3050ce9c36967430a4e"
+      "sha256": "bc2fdcaa745517f2b42901aeb8e4315acc5998e2127e9228a7561fb84a0be808"
     },
     {
       "path": "original-data/t000/core.json.gz",
@@ -743,8 +753,8 @@
     },
     {
       "path": "visual.html",
-      "bytes": 5168,
-      "sha256": "cde41a458c978e5be90cc34d34a35e26f291ad8149c511006c92fb271fd5ce4f"
+      "bytes": 5218,
+      "sha256": "d6f73d47a92f9758ae04a36ad3524d2f9761a471dcf7583cc8a8d52d2e7a1a07"
     }
   ]
 }
